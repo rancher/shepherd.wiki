@@ -1,5 +1,3 @@
-# How to Use Shepherd For Testing
-
 This section explains how to use Shepherd for Testing Projects by generating a Shepherd version and importing Shepherd to your projects.
 
 ## Generate Shepherd version
