@@ -80,7 +80,7 @@ This section covers how to run the test suites in rancher/rancher with [testify 
 
 ### Running the tests in a terminal with Go Test Command
 
-To run the test with the go test command, the configuration file environment variable has to be set. You can set it by following [this](#exporting-the-environment-variable-in-terminal-with-go-test-command).
+To run the test with the go test command, the configuration file environment variable has to be set. You can set it by following [this][exporting-the-environment-variable-in-terminal-with-go-test-command].
 
 You can use the go test command to run a single test:
 
@@ -100,7 +100,7 @@ You can use the go test command to run the whole suite:
 > Before running the tests with VSCode, installing [Go in Visual Code][go-in-visual-code] extension is highly recommended.
 This extension bundles many good and required Go-related LSP servers, Linters, Formatters, and Debugger.
 
-To run the test with VSCode, the configuration file environment variable has to be set. You can set it by following [this](#adding-the-environment-variable-on-vscode).
+To run the test with VSCode, the configuration file environment variable has to be set. You can set it by following [this][adding-the-environment-variable-on-vscode].
 
 On top of each test and suite, there is an option to RUN or DEBUG them. You can use Run Test option.
 
@@ -110,3 +110,5 @@ On top of each test and suite, there is an option to RUN or DEBUG them. You can 
 [rancher-docs-creating-api]: https://ranchermanager.docs.rancher.com/reference-guides/user-settings/api-keys#creating-an-api-key
 [shepherd-client-field]: https://github.com/rancher/shepherd/blob/main/clients/rancher/config.go#L3-L17]
 [link-to-shepherd]: https://github.com/rancher/shepherd
+[adding-the-environment-variable-on-vscode]: https://github.com/rancher/shepherd/wiki/Running-Tests-Locally#adding-the-environment-variable-on-vscode
+[exporting-the-environment-variable-in-terminal-with-go-test-command]: https://github.com/rancher/shepherd/wiki/Running-Tests-Locally#exporting-the-environment-variable-in--terminal-with-go-test-command
