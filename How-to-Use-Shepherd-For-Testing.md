@@ -27,9 +27,9 @@ You can import Shepherd as any other go module to your testing project. Run the 
 
 ## How to test remote changes with Shepherd and Your Testing Project
 
-1. GET request to this URL but using your fork `https://proxy.golang.org/github.com/<Fork>/shepherd/@v/<placeholder>.info`
+1. GET request to this URL but using your fork `https://proxy.golang.org/github.com/<fork>/shepherd/@v/<placeholder>.info`
 
-    a. Replace `<fork>` with your lowercase actual fork `<placeholder>` with your latest commit from your fork and branch
+    a. Replace `<fork>` with your lowercase actual fork and, `<placeholder>` with your latest commit from your fork and branch
 2. In the replace section of your testing project place this line `github.com/rancher/shepherd => github.com/<fork>/shepherd <version>`
     
     a. Replace `<fork>` with your actual fork and `<version>` with the version you generated from step 1.
