@@ -1,6 +1,6 @@
 This section explains how to use Shepherd for Testing Projects by generating a Shepherd version and importing Shepherd to your projects.
 
-## Generate Shepherd version
+## Generate Shepherd Version
 
 1. GET request to this URL `https://proxy.golang.org/github.com/rancher/shepherd/@v/<placeholder>.info`
 
