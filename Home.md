@@ -2,6 +2,7 @@ Welcome to the Rancher wiki!
 
 ***
 
+### About Shepherd
 
 Shepherd provides tools for writing integrations and validation tests. Shepherd manages interactions with the external services being tested and aids in cleaning up resources after a test is completed. 
 
