@@ -10,9 +10,8 @@ Welcome to the Rancher wiki!
 * [Running Tests Locally][running-tests-locally]
   * [Configuration File][configuration-file]
   * [Running Your Test with Your Configuration File][running-your-test-with-your-configuration]
-* Working with Your Testing Project
-  * [Working with Rancher][working-with-rancher]
-    * [Release Validation Pipelines][release-validation-pipelines]
+* [Use Cases: Rancher][working-with-rancher]
+  * [Rancher Release Validation Pipelines][release-validation-pipelines]
 
 
 [how-to-use-shepherd-for-testing]: https://github.com/rancher/shepherd/wiki/How-to-Use-Shepherd-For-Testing
