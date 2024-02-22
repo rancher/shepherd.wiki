@@ -1,6 +1,3 @@
-
-***
-
 * [Table of Contents][table-of-contents]
 * [How to Use Shepherd For Testing][how-to-use-shepherd-for-testing]
   * [Generate Shepherd Version][generate-shepherd-version]
