@@ -25,7 +25,7 @@ Version is what will be used in go get or by updating it in the go.mod file dire
 ## How to Import Shepherd to Your Testing Project
 You can import Shepherd as any other go module to your testing project. Run the go command in your testing project: `go get github.com/rancher/shepherd@version` where `version` is the version generated above.
 
-## How to test remote changes with Shepherd and Your Testing Project
+## How to Test Remote Changes with Shepherd and Your Testing Project
 
 1. GET request to this URL but using your fork `https://proxy.golang.org/github.com/<fork>/shepherd/@v/<placeholder>.info`
 
