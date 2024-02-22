@@ -1,3 +1,9 @@
+Welcome to the Rancher wiki!
+
+***
+
+#Table of Contents
+
 * [How to Use Shepherd For Testing][how-to-use-shepherd-for-testing]
   * [Generate Shepherd Version][generate-shepherd-version]
   * [How to Import Shepherd to Your Testing Project][how-to-import-shepherd-to-your-testing-project]
@@ -7,7 +13,6 @@
 * Working with Your Testing Project
   * [Working with Rancher][working-with-rancher]
     * [Release Validation Pipelines][release-validation-pipelines]
-
 
 
 [how-to-use-shepherd-for-testing]: https://github.com/rancher/shepherd/wiki/How-to-Use-Shepherd-For-Testing
