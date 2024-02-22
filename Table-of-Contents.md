@@ -1,4 +1,3 @@
-* [Table of Contents][home]
 * [How to Use Shepherd For Testing][how-to-use-shepherd-for-testing]
   * [Generate Shepherd Version][generate-shepherd-version]
   * [How to Import Shepherd to Your Testing Project][how-to-import-shepherd-to-your-testing-project]
@@ -10,9 +9,6 @@
     * [Release Validation Pipelines][release-validation-pipelines]
 
 
-
-
-[home]: https://github.com/rancher/shepherd/wiki
 
 [how-to-use-shepherd-for-testing]: https://github.com/rancher/shepherd/wiki/How-to-Use-Shepherd-For-Testing
 [generate-shepherd-version]: https://github.com/rancher/shepherd/wiki/How-to-Use-Shepherd-For-Testing#generate-shepherd-version
