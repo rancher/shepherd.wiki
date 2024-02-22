@@ -25,4 +25,4 @@
 
 
 [working-with-rancher]:https://github.com/rancher/shepherd/wiki/Working-with-Rancher
-[release-validation-pipelines]: https://github.com/rancher/shepherd/wiki/How-to-Use-Shepherd-For-Testing#how-to-work-locally-with-shepherd-and-your-testing-project
+[release-validation-pipelines]: https://github.com/rancher/shepherd/wiki/Working-With-Rancher:-Release-Validation-Pipelines
