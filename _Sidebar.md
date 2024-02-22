@@ -5,9 +5,8 @@
 * [Running Tests Locally][running-tests-locally]
   * [Configuration File][configuration-file]
   * [Running Your Test with Your Configuration File][running-your-test-with-your-configuration]
-* Working with Your Testing Project
-  * [Working with Rancher][working-with-rancher]
-    * [Release Validation Pipelines][release-validation-pipelines]
+* [Use Cases: Rancher][working-with-rancher]
+  * [Rancher Release Validation Pipelines][release-validation-pipelines]
 
 
 [table-of-contents]: https://github.com/rancher/shepherd/wiki#table-of-contents
