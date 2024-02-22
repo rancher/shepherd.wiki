@@ -2,7 +2,14 @@ Welcome to the Rancher wiki!
 
 ***
 
-# Table of Contents
+
+Shepherd provides tools for writing integrations and validation tests. Shepherd manages interactions with the external services being tested and aids in cleaning up resources after a test is completed. 
+
+Shepherd is organized into two disciplines: clients, and extensions. Shepherd consists of a few core libraries used to make it easy to write homologous tests. See [extensions](https://github.com/rancher/shepherd?tab=readme-ov-file#extensions) and [clients](https://github.com/rancher/shepherd?tab=readme-ov-file#clients) for more details.
+
+***
+
+#### Table of Contents
 
 * [How to Use Shepherd For Testing][how-to-use-shepherd-for-testing]
   * [Generate Shepherd Version][generate-shepherd-version]
