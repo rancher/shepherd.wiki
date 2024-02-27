@@ -10,12 +10,12 @@ Before starting to read this section, please read below:
 
 ## Infrastructure and Pipelines
 
-Infrastructure and Pipelines are strongly related with the Shepherd as it is a testing framework.
+Infrastructure and Pipelines are strongly related to the Shepherd as a testing framework.
 
 ### Integration
 
-Rancher uses [Drone][drone-repo] pipeline and [Dapper containers][dapper-repo]. Existing tests happen against [v2prov][v2prov-setup] downstream clusters or Rancher local cluster.
-As a Shepherd de facto standard, it needs a configuration file. And the configuration setup happens before the v2prov downstream cluster is up.
+Rancher uses [Drone][drone-repo] pipeline and [Dapper containers][dapper-repo]. Existing tests happen against [v2prov][v2prov-setup] downstream clusters or Rancher local clusters.
+As a Shepherd de facto standard, it needs a configuration file. The configuration setup happens before the v2prov downstream cluster is up.
 
 After the setup is completed, the suites inside this directory run sequentially. You can learn more about this step, [here][go-integration-tests-in-CI].
 
@@ -25,7 +25,8 @@ More information can be found [integration tests documentation][integration-test
 
 Validation tests on Rancher are the tests that run on demand.
 Because of this, to run validation tests, and release pipelines, Jenkins pipelines are being used on Rancher,
-you can check some pipeline examples [here][pipeline-dir]. 
+you can check some pipeline examples [here][pipeline-dir].
+These tests can run recurringly in the [recurring pipeline][pipeline-recurring] if their tags and flags are set.
 
 Validation tests can run against actual environments, docker-like environments - such as integration testing.
 Creating or setting an environment as desired is achieved by using the Corral.
@@ -44,14 +45,14 @@ Unlike the validation tests, the only necessary setup is this configuration file
 
 Before starting to read this section, you can learn more about infrastructure and pipeline tools that are used for the validation tests [here][pipeline-infra-validation-section].
 
-Validation Tests are divided into two different subcatogories:
+Validation Tests are divided into two different subcategories:
 
 - Standalone Validation Tests
 - Release Validation Pipelines
 
 ### Standalone Validation Tests
 
-As mentioned previously, the validation test examples are given with Rancher tests. And these Rancher validation tests can be found in the [v2/validation][rancher-v2-validation] directory in the Rancher repository. These tests run on demand and require external services. For example, a Rancher instance with a downstream cluster with a cloud provider.
+As mentioned previously, the validation test examples are given with Rancher tests. These Rancher validation tests can be found in the [v2/validation][rancher-v2-validation] directory in the Rancher repository. These tests run on demand and require external services —for example, a Rancher instance with a downstream cluster with a cloud provider.
 
 To run these tests, a configuration file is required. Learn more about configuration files, [here][configuration-docs].
 
@@ -74,6 +75,7 @@ You can read more about Pipeline Packages and Release Validation Pipelines, [her
 [v2prov-setup]: https://github.com/rancher/rancher/blob/release/v2.9/tests/v2prov/cluster/clusters.go
 
 [pipeline-dir]: https://github.com/rancher/rancher/tree/release/v2.9/tests/v2/validation
+[pipeline-recurring]: https://github.com/rancher/rancher/blob/release/v2.9/tests/v2/validation/Jenkinsfile.recurring
 [corral-repo]: https://github.com/rancherlabs/corral
 [corral-packages-repo]: https://github.com/rancherlabs/corral-packages
 
