@@ -23,10 +23,7 @@ More information can be found [integration tests documentation][integration-test
 
 ### Validation
 
-Validation tests on Rancher are the tests that run on demand.
-Because of this, to run validation tests, and release pipelines, Jenkins pipelines are being used on Rancher,
-you can check some pipeline examples [here][pipeline-dir].
-These tests can run recurringly in the [recurring pipeline][pipeline-recurring] if their tags and flags are set.
+Validation tests are run both on-demand and on a recurring basis through this [pipeline][pipeline-recurring, provided their tags or flags are set appropriately. To run validation tests on demand, Jenkins pipelines are used and you can check out some pipeline examples [here][pipeline-dir].
 
 Validation tests can run against actual environments, docker-like environments - such as integration testing.
 Creating or setting an environment as desired is achieved by using the Corral.
