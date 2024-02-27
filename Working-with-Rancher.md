@@ -23,7 +23,7 @@ More information can be found [integration tests documentation][integration-test
 
 ### Validation
 
-Validation tests are run both on-demand and on a recurring basis through this [pipeline][pipeline-recurring, 
+Validation tests are run both on-demand and on a recurring basis through this [pipeline][pipeline-recurring], 
 provided their tags or flags are set appropriately. 
 To run validation tests on demand, Jenkins pipelines are used and you can check out some pipeline examples [here][pipeline-dir].
 
