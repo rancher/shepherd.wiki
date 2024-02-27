@@ -10,7 +10,7 @@ Before starting to read this section, please read below:
 
 ## Infrastructure and Pipelines
 
-Infrastructure and Pipelines are strongly related to the Shepherd as a testing framework.
+Infrastructure and Pipelines are strongly related to the Shepherd as it is a testing framework.
 
 ### Integration
 
