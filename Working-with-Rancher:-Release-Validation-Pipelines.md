@@ -291,7 +291,7 @@ corralConfigs:
         registry_key: "" #String, registry key when provisioning a airgap setup
     corralSSHPath: "myPEMKeyPath" #String
 corralPackages:
-corralPackageImages:
+  corralPackageImages:
     airgapCustomCluster: "myPathToCorralRancherAirgapCustomClusterPackage" #String
     rancherha: "myPathToCorralRancherHAPackage" #String, this should match corralRancherHA input
 corralRancherHA:
