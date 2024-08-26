@@ -27,6 +27,7 @@ Configuration is loaded from the yaml or json file described in CATTLE_TEST_CONF
 
 ### Table of Contents
 
+* [Concepts][concepts]
 * [How to Use Shepherd For Testing][how-to-use-shepherd-for-testing]
   * [Generate Shepherd Version][generate-shepherd-version]
   * [How to Import Shepherd to Your Testing Project][how-to-import-shepherd-to-your-testing-project]
@@ -37,6 +38,7 @@ Configuration is loaded from the yaml or json file described in CATTLE_TEST_CONF
   * [Rancher Release Validation Pipelines][release-validation-pipelines]
 
 
+[concepts]: https://github.com/rancher/shepherd/wiki/Concepts
 [how-to-use-shepherd-for-testing]: https://github.com/rancher/shepherd/wiki/How-to-Use-Shepherd-For-Testing
 [generate-shepherd-version]: https://github.com/rancher/shepherd/wiki/How-to-Use-Shepherd-For-Testing#generate-shepherd-version
 [how-to-import-shepherd-to-your-testing-project]: https://github.com/rancher/shepherd/wiki/How-to-Use-Shepherd-For-Testing#how-to-import-shepherd-to-your-testing-project
