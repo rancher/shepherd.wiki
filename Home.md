@@ -12,7 +12,7 @@ Shepherd is an open-source testing tool for writing Rancher and Kubernetes tests
 * [Tutorial][tutorial]
 * [How to Use Shepherd in a Testing Project][how-to-use-shepherd-for-testing]
   * [Generate Shepherd Version][generate-shepherd-version]
-  * [How to Import Shepherd to Your Testing Project][how-to-import-shepherd-to-your-testing-project]
+  * [How to Import Shepherd to a Testing Project][how-to-import-shepherd-to-your-testing-project]
 * [Running Tests Locally][running-tests-locally]
   * [Configuration File][configuration-file]
   * [Running Your Test with Your Configuration File][running-your-test-with-your-configuration]
