@@ -22,7 +22,7 @@ This section explains how to use Shepherd for Testing Projects by generating a S
 
 Version is what will be used in go get or by updating it in the go.mod file directly.
 
-## How to Import Shepherd to Your Testing Project
+## How to Import Shepherd to a Testing Project
 You can import Shepherd as any other go module to your testing project. Run the go command in your testing project: `go get github.com/rancher/shepherd@version` where `version` is the version generated above.
 
 ## How to Test Remote Changes with Shepherd and Your Testing Project
