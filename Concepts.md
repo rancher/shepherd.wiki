@@ -1,8 +1,18 @@
+## Clients
+Clients are used to create the resources in the tests. The advantage of the clients is they register the cleanups with sessions, making resource cleanup trivial. 
+
+There are different clients such as; 
+
+* The rancher client: is used to create resources on a rancher instance. Given a host URL, and a bearer token the rancher client communicates directly with the rancher instance. 
+
+* The dynamic client: is used as a means of communication on a downstream cluster and used for Kubernetes resource management on that cluster. 
+
+* The k3d client: is used to create a minimal k3d cluster, this is to give the integration tests the ability to test against a downstream cluster.
+
+You can check the other clients in [this directory][clients-dir].
+
 ## Extensions
 Extensions are functions that complete common operations used by tests. Extensions should not require much configuration or support multiple behaviors. Extensions should be simple enough to be used in many tests without needing to be tested themselves.
-
-## Clients
-Clients are used to create the resources in the tests. The advantage of the clients is they register the cleanups with sessions, making resource cleanup trivial. There are three clients; the rancher client, the dynamic client, and the k3d client. The rancher client is used to create resources on a rancher instance. Given a host URL, and a bearer token the rancher client communicates directly with the rancher instance. The dynamic client is used as a means of communication on a downstream cluster and used for Kubernetes resource management on that cluster. The k3d client is used to create a minimal k3d cluster, this is to give the integration tests the ability to test against a downstream cluster.
 
 ## Wait
 Wait is used to monitor resources, and wait for specified conditions. There are multiple ways to wait for a resource. There is WatchWait that uses the `watch.Interface` of a resource to wait until the check function returns true. For more generic polling or waiting, the "k8s.io/apimachinery/pkg/util/wait" package can be used.
@@ -20,3 +30,8 @@ Integration tests - Don't require any external configuration or access to other 
 
 Validation tests - Require access to external services and need a config file to run them.
 
+
+
+
+
+[clients-dir]: https://github.com/rancher/shepherd/tree/main/clients
