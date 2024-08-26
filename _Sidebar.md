@@ -1,5 +1,5 @@
 * [Table of Contents][table-of-contents]
-* * [Concepts][concepts]
+* [Concepts][concepts]
 * [How to Use Shepherd For Testing][how-to-use-shepherd-for-testing]
   * [Generate Shepherd Version][generate-shepherd-version]
   * [How to Import Shepherd to Your Testing Project][how-to-import-shepherd-to-your-testing-project]
