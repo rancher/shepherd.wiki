@@ -1,4 +1,5 @@
 * [Table of Contents][table-of-contents]
+* * [Concepts][concepts]
 * [How to Use Shepherd For Testing][how-to-use-shepherd-for-testing]
   * [Generate Shepherd Version][generate-shepherd-version]
   * [How to Import Shepherd to Your Testing Project][how-to-import-shepherd-to-your-testing-project]
@@ -8,7 +9,7 @@
 * [Use Cases: Rancher][working-with-rancher]
   * [Rancher Release Validation Pipelines][release-validation-pipelines]
 
-
+[concepts]: https://github.com/rancher/shepherd/wiki#concepts
 [table-of-contents]: https://github.com/rancher/shepherd/wiki#table-of-contents
 
 [how-to-use-shepherd-for-testing]: https://github.com/rancher/shepherd/wiki/How-to-Use-Shepherd-For-Testing
