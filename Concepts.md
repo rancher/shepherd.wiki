@@ -1,8 +1,3 @@
-## Integration vs Validation
-Integration tests - Don't require any external configuration or access to other external services. These should also be short-running as they will run on every PR within CI. Integration tests do not need access keys to cloud providers to run.
-
-Validation tests - Require access to external services and need a config file to run them.
-
 ## Extensions
 Extensions are functions that complete common operations used by tests. Extensions should not require much configuration or support multiple behaviors. Extensions should be simple enough to be used in many tests without needing to be tested themselves.
 
@@ -17,3 +12,11 @@ Sessions are used to track resources created by tests. A session allows cleanup 
 
 ## Configuration
 Configuration is loaded from the YAML or JSON file described in CATTLE_TEST_CONFIG. Configuration objects are loaded from their associated key in the configuration file. Default values can also be set on configuration objects.
+
+***
+
+## Integration vs Validation
+Integration tests - Don't require any external configuration or access to other external services. These should also be short-running as they will run on every PR within CI. Integration tests do not need access keys to cloud providers to run.
+
+Validation tests - Require access to external services and need a config file to run them.
+
