@@ -1,4 +1,4 @@
-Welcome to the Rancher wiki!
+Welcome to the Shepherd wiki!
 
 ### Concepts
 
