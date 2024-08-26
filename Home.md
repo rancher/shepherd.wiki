@@ -1,15 +1,5 @@
 Welcome to the Rancher wiki!
 
-***
-
-### Shepherd
-
-Shepherd provides tools for writing integrations and validation tests. Shepherd manages interactions with the external services being tested and aids in cleaning up resources after a test is completed. 
-
-Shepherd is organized into two disciplines: clients, and extensions. Shepherd consists of a few core libraries used to make it easy to write homologous tests. See [extensions](https://github.com/rancher/shepherd/wiki#extensions) and [clients](https://github.com/rancher/shepherd/wiki#clients) for more details.
-
-***
-
 ### Concepts
 
 #### Integration vs Validation
