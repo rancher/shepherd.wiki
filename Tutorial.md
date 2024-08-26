@@ -94,7 +94,7 @@ client, err := d.client.WithSession(subSession)
 require.NoError(d.T(), err)
 ```
 
-For functions that complete common operations used by tests, and can be implemented into actions or extensions, you can check [actions vs extensions][actions-vs-extensions]. Helpers ideally should not require much configuration or support multiple behaviors. Extensions should aim to be simple enough to be used in many tests without needing to be tested themselves.
+For functions that complete common operations used by tests, and can be implemented into actions or extensions, you can check [actions vs extensions][actions-vs-extensions]. Helpers ideally should not require much configuration or support multiple behaviors.
 
 ```
 err = users.AddProjectMember(client, p.project, p.testUser, "project-member")
