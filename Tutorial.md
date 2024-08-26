@@ -126,4 +126,4 @@ func TestDemoTestSuite(t *testing.T) {
 [testify-suites]: https://github.com/stretchr/testify
 [sessions]: https://github.com/rancher/shepherd/wiki/Concepts#sessions
 [testify-test-prefix]: https://github.com/stretchr/testify?tab=readme-ov-file#suite-package
-[actions-vs-extensions]: TODO
+[actions-vs-extensions]: https://github.com/rancher/shepherd/wiki/Concepts#extensions-vs-actions
