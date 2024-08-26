@@ -12,16 +12,20 @@ There are different clients such as;
 You can check the other clients in [this directory][clients-dir].
 
 ## Extensions
+
 Extensions are functions that complete common operations used by tests. Extensions should not require much configuration or support multiple behaviors. Extensions should be simple enough to be used in many tests without needing to be tested themselves.
 
 ## Wait
+
 Wait is used to monitor resources, and wait for specified conditions. There are multiple ways to wait for a resource. There is WatchWait that uses the `watch.Interface` of a resource to wait until the check function returns true. For more generic polling or waiting, the "k8s.io/apimachinery/pkg/util/wait" package can be used.
 
 ## Sessions
+
 Sessions are used to track resources created by tests. A session allows cleanup functions to be registered while it is open. Once a session is closed the cleanup functions will be called latest to oldest. Sessions should be closed after a set of tests that use the same resources is completed. This eliminates the need for each test to create and tear down its resources allowing for more efficient reuse of some resources. When paired with a client sessions are a powerful tool that can track and clean up any resource a test creates with no additional work from the developer.
 
 ## Configuration
-Configuration is loaded from the YAML or JSON file described in CATTLE_TEST_CONFIG. Configuration objects are loaded from their associated key in the configuration file. Default values can also be set on configuration objects.
+
+Configuration is loaded from the YAML or JSON file described in `CATTLE_TEST_CONFIG`. Configuration objects are loaded from their associated key in the configuration file. Default values can also be set on configuration objects.
 
 ***
 
