@@ -10,7 +10,7 @@ For example, if we were writing tests that ensure project roles have appropriate
 
 Using the shepherd clients when possible will ensure that any resources created by tests will be cleaned up, and not interfere with other tests.
 
-A test is responsible for cleaning up any resource it creates fully before the next test is run. See [Sessions][sessions] for how to track resources in tests.
+A test is responsible for cleaning up any resource it creates fully before the next test is run. See [sessions][sessions] for how to track resources in tests.
 
 
 ## Tutorial
