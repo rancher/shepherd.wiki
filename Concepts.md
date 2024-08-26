@@ -36,7 +36,7 @@ Integration tests - Don't require any external configuration or access to other 
 Validation tests - Require access to external services and need a config file to run them.
 
 
-## Extensions vs Extensions
+## Extensions vs Actions
 
 Extensions are helpers on CRUD commands on singular resources. There are API calls used through the client that require a lot of setup to do a singular CRUD, the extensions are meant to facilitate this. An extension should aim to be generic enough that refactors should not be issued, simply because if an extension requires several refactors it is a big indicator that it is changing because of test flow. 
 
