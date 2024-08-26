@@ -30,11 +30,17 @@ Configuration is loaded from the YAML or JSON file described in `CATTLE_TEST_CON
 ***
 
 ## Integration vs Validation
+
 Integration tests - Don't require any external configuration or access to other external services. These should also be short-running as they will run on every PR within CI. Integration tests do not need access keys to cloud providers to run.
 
 Validation tests - Require access to external services and need a config file to run them.
 
 
+## Extensions vs Extensions
+
+Extensions are helpers on CRUD commands on singular resources. There are API calls used through the client that require a lot of setup to do a singular CRUD, the extensions are meant to facilitate this. An extension should aim to be generic enough that refactors should not be issued, simply because if an extension requires several refactors it is a big indicator that it is changing because of test flow. 
+
+Actions are functions that complete common operations used by tests. Actions don't require much configuration or support multiple behaviors and are usually a combination of CRUD commands to facilitate test setup. Essentially they can be any type of test setup or non-generic CRUD.   Actions are anything that combines multiple CRUD commands, is a CRUD or template helper that uses a custom config that specific to the testing, has any sort of test validation that would only work for the testing, or a function that combines the configuration with the CRUD.
 
 
 
